@@ -41,7 +41,7 @@ function Header() {
           </a>
         </div>
         <a
-          href="https://salao.modello.com.br"
+          href="https://gestao.modello.com.br"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-block bg-graphite text-white px-6 py-2.5 rounded-lg font-sans text-[12px] font-semibold uppercase tracking-[0.1em] hover:opacity-80 transition-opacity"
